@@ -238,6 +238,12 @@ main {
   color: var(--muted);
 }
 
+.photo-credit {
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
 .project-tags {
   display: flex;
   flex-wrap: wrap;
